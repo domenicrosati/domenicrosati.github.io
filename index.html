@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Domenic Rosati researches machine learning safety, tamper resistance, and algebraic approaches to model behaviour and verification."
+    />
+    <meta name="theme-color" content="#f4f1e9" />
+    <title>Domenic Rosati</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="intro">
+        <div>
+          <p class="eyebrow">Domenic Rosati</p>
+          <h1>Mathematical guarantees for safe machine learning.</h1>
+          <p class="lede">
+            I’m a computer science PhD student at Dalhousie University. I work on tamper
+            resistance for open-weight models and algebraic approaches to guaranteed behaviour
+            and verification.
+          </p>
+          <nav aria-label="Primary links">
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=80aJAKYAAAAJ">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/cinemod-itasor/">LinkedIn</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <img
+          class="portrait"
+          src="domenic.jpg"
+          alt="Domenic Rosati"
+          width="560"
+          height="501"
+        />
+      </header>
+
+      <section aria-labelledby="questions-title">
+        <p class="section-label">Current questions</p>
+        <h2 id="questions-title">What I’m working on</h2>
+        <div class="questions">
+          <article>
+            <h3>Tamper-resistant learning systems</h3>
+            <p>
+              What would it take for a model’s safety properties to survive adversarial
+              fine-tuning? I’m interested in guarantees that state exactly which updates,
+              objectives, and attacker capabilities they cover.
+            </p>
+          </article>
+          <article>
+            <h3>Algebraic structure and verification</h3>
+            <p>
+              I’m exploring whether symmetries, invariants, and constrained parameterizations
+              can make learned behaviour more legible—and support useful, checkable guarantees.
+            </p>
+          </article>
+          <article>
+            <h3>Training dynamics as part of safety</h3>
+            <p>
+              A model’s outputs at release do not tell us how it will change. I study the
+              relationship between representations, optimization geometry, transfer, and the
+              behaviour reachable through training.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="work-title">
+        <p class="section-label">Selected work</p>
+        <h2 id="work-title">A few papers from this program</h2>
+        <div class="papers">
+          <a class="paper" href="https://arxiv.org/abs/2610.09004">
+            <span class="paper-year">2026</span>
+            <span>
+              <strong>Removing Information Content Does Not Certify Tamper Resistance in Open-Weight Models</strong>
+              <small>Why information removal alone cannot guarantee slow recovery under fine-tuning.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2607.22929">
+            <span class="paper-year">2026</span>
+            <span>
+              <strong>Distribution-Specific Curvature Control with Finite-Sample Guarantees for Open-Weight Safety</strong>
+              <small>Localized optimization control with an explicit, bounded threat model.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2602.18868">
+            <span class="paper-year">2026</span>
+            <span>
+              <strong>Limits of Convergence-Rate Control for Open-Weight Safety</strong>
+              <small>Both a construction for slowing optimization and a limit on that approach.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="all-work">
+          The fuller—and more varied—publication list is on
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=80aJAKYAAAAJ">Google Scholar</a>.
+        </p>
+      </section>
+
+      <footer id="contact">
+        <p class="section-label">Contact</p>
+        <h2>If these questions overlap with yours, I’d be glad to hear from you.</h2>
+        <p class="email">domenic <span>(dot)</span> rosati <span>(at)</span> dal <span>(dot)</span> ca</p>
+        <p class="fineprint">Halifax, Nova Scotia · Dalhousie University</p>
+      </footer>
+    </main>
+  </body>
+</html>
